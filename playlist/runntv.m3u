@@ -226,11 +226,11 @@ https://supflm.cdn.runn.tv/runntv/stream/p_supjio/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://superfine.cdn.runn.tv/runntv/stream/p_supflm/playlist.m3u8
 
-#EXTINF:-1 tvg-id="70" tvg-name="suptam" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SUPTAM/Web/thumbnail/22ccb58a-9662-4702-9340-341b18816788.png" group-title="Movies" tvg-chno="70",Superfine Tamil
+#EXTINF:-1 tvg-id="4" tvg-name="p_pktflm" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/Web/thumbnail/logo_web.png" group-title="Short Films" tvg-chno="4",Pocket Films
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://supflm-tamil.cdn.runn.tv/runntv/stream/suptam/playlist.m3u8
+https://pktflm.cdn.runn.tv/runntv/stream/p_pktflm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="104" tvg-name="punsho" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PUNSHO/Web/thumbnail/d41fab8a-7d24-4304-9dae-9b1952bb7201.png" group-title="Short Films" tvg-chno="104",Punjabi Shorts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -454,11 +454,29 @@ https://kcm.cdn.runn.tv/amg02159c10/hls.m3u8
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://balajitelefilms-runntv.vgcdn.net/vglive-sk-864130/v1/019d675553f51ea540a815e5635b31/019d67562bdd1ea540a815e5635b34/playlist.m3u8
 
-#EXTINF:-1 tvg-id="179" tvg-name="nhtamil" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NHTAMIL/Web/thumbnail/42a9f19b-4369-4e18-95a9-cd60d3f79169.png" group-title="Undefined" tvg-chno="179",NH Tamil Gold
+#EXTINF:-1 tvg-id="182" tvg-name="ptcmus" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCMUS/Web/thumbnail/518f2270-80c7-4e67-8824-618027dd71de.png" group-title="Undefined" tvg-chno="182",PTC Music
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://nhtamil.cdn.runn.tv/nhstdz/stream/nhtamil/playlist.m3u8
+https://ptc.cdn.runn.tv/ptc_musicCDN/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="183" tvg-name="ptcnew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png" group-title="Undefined" tvg-chno="183",PTC News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://runn.tv
+#EXTVLCOPT:http-referrer=https://runn.tv/
+https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="180" tvg-name="ptcpun" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCPUN/Web/thumbnail/ce1682d5-f45a-4927-aa85-14d3df903255.png" group-title="Undefined" tvg-chno="180",PTC Punjabi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://runn.tv
+#EXTVLCOPT:http-referrer=https://runn.tv/
+https://ptc.cdn.runn.tv/ptc_punjabiCDN/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="181" tvg-name="ptcgol" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCGOL/Web/thumbnail/d43b3ca8-6963-4a91-9224-a9f701aa38e4.png" group-title="Undefined" tvg-chno="181",PTC Punjabi Gold
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://runn.tv
+#EXTVLCOPT:http-referrer=https://runn.tv/
+https://ptc.cdn.runn.tv/ptc_punjabi_goldCDN/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="178" tvg-name="rbngla" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png" group-title="Undefined" tvg-chno="178",Republic Bangla
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -478,29 +496,11 @@ https://rbharat.cdn.runn.tv/amg01218c7/hls.m3u8
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8
 
-#EXTINF:-1 tvg-id="176" tvg-name="rkanda" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png" group-title="Undefined" tvg-chno="176",Republic Kannada
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://runn.tv
-#EXTVLCOPT:http-referrer=https://runn.tv/
-https://rkannada.cdn.runn.tv/amg01218c4/hls.m3u8
-
 #EXTINF:-1 tvg-id="174" tvg-name="rpbctv" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png" group-title="Undefined" tvg-chno="174",Republic TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://republictv.cdn.runn.tv/amg01218c6/hls.m3u8
-
-#EXTINF:-1 tvg-id="190" tvg-name="rojmov" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJMOV/Web/thumbnail/6b874523-6513-40f3-9492-aff6a595ad98.png" group-title="Undefined" tvg-chno="190",ROJA MOVIES
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://runn.tv
-#EXTVLCOPT:http-referrer=https://runn.tv/
-https://rojadigital.cdn.runn.tv/rojamovies/rojamovies/index.m3u8
-
-#EXTINF:-1 tvg-id="192" tvg-name="rojatv" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJATV/Web/thumbnail/0a536aed-c034-4e31-afe1-84af0a123143.png" group-title="Undefined" tvg-chno="192",ROJA TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://runn.tv
-#EXTVLCOPT:http-referrer=https://runn.tv/
-https://rojadigital.cdn.runn.tv/rojatv/rojatv/index.m3u8
 
 #EXTINF:-1 tvg-id="137" tvg-name="suptel" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SUPTEL/Web/thumbnail/2a77cbcc-4c18-4f09-bdc4-ba722efebe6d.png" group-title="Undefined" tvg-chno="137",Superfine Telugu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -550,12 +550,6 @@ https://d3ntrii1obp834.cloudfront.net/index.m3u8
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d3f4heh688zv6z.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="156" tvg-name="zeeknw" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEKNW/Web/thumbnail/46a9b743-0b0e-4282-aadd-2fa0cfa8184b.png" group-title="Undefined" tvg-chno="156",Zee Kannada News
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://runn.tv
-#EXTVLCOPT:http-referrer=https://runn.tv/
-https://d1lxidc0d3upz1.cloudfront.net/index.m3u8
-
 #EXTINF:-1 tvg-id="157" tvg-name="zeempc" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEMPC/Web/thumbnail/ba30dc20-c1ec-485e-a103-c62fedd0ef44.png" group-title="Undefined" tvg-chno="157",Zee MP Chattisgarh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
@@ -567,6 +561,12 @@ https://dj8ytslnga9bq.cloudfront.net/index.m3u8
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2i5cdjvd1pr5l.cloudfront.net/index.m3u8
+
+#EXTINF:-1 tvg-id="159" tvg-name="zeephp" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEPHP/Web/thumbnail/507e4430-4ebd-4558-b163-c5e8197aee49.png" group-title="Undefined" tvg-chno="159",Zee Punjab Haryana HP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://runn.tv
+#EXTVLCOPT:http-referrer=https://runn.tv/
+https://d2ojjyn7hq12yb.cloudfront.net/index.m3u8
 
 #EXTINF:-1 tvg-id="160" tvg-name="zeeraj" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEERAJ/Web/thumbnail/9535573d-33d5-4fb0-92a9-d6d19be7737b.png" group-title="Undefined" tvg-chno="160",Zee Rajasthan News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
