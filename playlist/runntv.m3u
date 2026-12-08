@@ -316,223 +316,223 @@ https://loolookids.cdn.runn.tv/146-235-11653.m3u8
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://nunutv.cdn.runn.tv/runntv/stream/p_nunutv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="100" tvg-name="abpana" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPANA/Web/thumbnail/677e1366-c162-47dd-8ba6-ca44a19ccbc4.png" group-title="News &amp; Opinion" tvg-chno="100",ABP Ananda
+#EXTINF:-1 tvg-id="100" tvg-name="abpana" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPANA/Web/thumbnail/677e1366-c162-47dd-8ba6-ca44a19ccbc4.png" group-title="News & Opinion" tvg-chno="100",ABP Ananda
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://abpnews.cdn.runn.tv/2042873/ananda/master.m3u8
 
-#EXTINF:-1 tvg-id="65" tvg-name="abpasm" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPASM/Mobile/thumbnail/8574857e-c550-4838-97b9-9b971c1d8976.png" group-title="News &amp; Opinion" tvg-chno="65",ABP Asmita
+#EXTINF:-1 tvg-id="65" tvg-name="abpasm" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPASM/Mobile/thumbnail/8574857e-c550-4838-97b9-9b971c1d8976.png" group-title="News & Opinion" tvg-chno="65",ABP Asmita
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://abpnews.cdn.runn.tv/2042876/asmita/master.m3u8
 
-#EXTINF:-1 tvg-id="64" tvg-name="abpmaj" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPMAJ/Mobile/thumbnail/f07ad06d-c6ef-4154-a888-baeb3455205b.png" group-title="News &amp; Opinion" tvg-chno="64",ABP Majha
+#EXTINF:-1 tvg-id="64" tvg-name="abpmaj" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPMAJ/Mobile/thumbnail/f07ad06d-c6ef-4154-a888-baeb3455205b.png" group-title="News & Opinion" tvg-chno="64",ABP Majha
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://abpnews.cdn.runn.tv/2042872/majha/master.m3u8
 
-#EXTINF:-1 tvg-id="20" tvg-name="abp_news" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPNEW/Web/thumbnail/logo_web.png" group-title="News &amp; Opinion" tvg-chno="20",ABP NEWS
+#EXTINF:-1 tvg-id="20" tvg-name="abp_news" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPNEW/Web/thumbnail/logo_web.png" group-title="News & Opinion" tvg-chno="20",ABP NEWS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://abpnews.cdn.runn.tv/2042871-b/abpnews/master.m3u8
 
-#EXTINF:-1 tvg-id="107" tvg-name="gtcnew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/Web/thumbnail/2dd84780-dad8-4485-819e-afb57d0f0e1a.png" group-title="News &amp; Opinion" tvg-chno="107",GTC News
+#EXTINF:-1 tvg-id="107" tvg-name="gtcnew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/Web/thumbnail/2dd84780-dad8-4485-819e-afb57d0f0e1a.png" group-title="News & Opinion" tvg-chno="107",GTC News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://gtc.ottlive.co.in/gtcnews/index.m3u8
 
-#EXTINF:-1 tvg-id="125" tvg-name="mahkhb" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHKHB/Web/thumbnail/8988666c-08ab-4d70-a22b-3f8fdc971f8e.png" group-title="News &amp; Opinion" tvg-chno="125",Mahua Khabar
+#EXTINF:-1 tvg-id="125" tvg-name="mahkhb" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHKHB/Web/thumbnail/8988666c-08ab-4d70-a22b-3f8fdc971f8e.png" group-title="News & Opinion" tvg-chno="125",Mahua Khabar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://mahua-khabar.cdn.runn.tv/mahuakhabarjio/index.m3u8
 
-#EXTINF:-1 tvg-id="12" tvg-name="prd_navbht" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_NAVBHT/Web/thumbnail/logo_web.png" group-title="News &amp; Opinion" tvg-chno="12",Navbharat
+#EXTINF:-1 tvg-id="12" tvg-name="prd_navbht" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_NAVBHT/Web/thumbnail/logo_web.png" group-title="News & Opinion" tvg-chno="12",Navbharat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://navbharat.cdn.runn.tv/master.m3u8
 
-#EXTINF:-1 tvg-id="31" tvg-name="newnat" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/Web/thumbnail/NEWS NATION Channel Logo.png" group-title="News &amp; Opinion" tvg-chno="31",News Nation
+#EXTINF:-1 tvg-id="31" tvg-name="newnat" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/Web/thumbnail/NEWS NATION Channel Logo.png" group-title="News & Opinion" tvg-chno="31",News Nation
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://newsnation.cdn.runn.tv/national/master_nnna_runntv.m3u8
 
-#EXTINF:-1 tvg-id="120" tvg-name="nnbrjh" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNBRJH/Web/thumbnail/0bc7c29a-d308-4e2e-bfdc-c2f61629d20f.png" group-title="News &amp; Opinion" tvg-chno="120",News State Bihar/JH
+#EXTINF:-1 tvg-id="120" tvg-name="nnbrjh" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNBRJH/Web/thumbnail/0bc7c29a-d308-4e2e-bfdc-c2f61629d20f.png" group-title="News & Opinion" tvg-chno="120",News State Bihar/JH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://newsnation.cdn.runn.tv/nnbrjh/master_nnbrjh_runntv.m3u8
 
-#EXTINF:-1 tvg-id="121" tvg-name="nnmpcg" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNMPCG/Web/thumbnail/9f9d37e6-f0d4-4f11-a97f-00c8cb5913f6.png" group-title="News &amp; Opinion" tvg-chno="121",News State MP/CG
+#EXTINF:-1 tvg-id="121" tvg-name="nnmpcg" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNMPCG/Web/thumbnail/9f9d37e6-f0d4-4f11-a97f-00c8cb5913f6.png" group-title="News & Opinion" tvg-chno="121",News State MP/CG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://newsnation.cdn.runn.tv/nnmp/master_nnmp_runntv.m3u8
 
-#EXTINF:-1 tvg-id="122" tvg-name="nnpbhr" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNPBHR/Web/thumbnail/b43717d4-5505-40d2-883e-9debd775ef4e.png" group-title="News &amp; Opinion" tvg-chno="122",News State Punjab/HR
+#EXTINF:-1 tvg-id="122" tvg-name="nnpbhr" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNPBHR/Web/thumbnail/b43717d4-5505-40d2-883e-9debd775ef4e.png" group-title="News & Opinion" tvg-chno="122",News State Punjab/HR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://newsnation.cdn.runn.tv/nnpunj/master_nnpunj_runntv.m3u8
 
-#EXTINF:-1 tvg-id="36" tvg-name="nnatuk" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/Web/thumbnail/aa098647-c807-4387-9be0-61289f46ad44.png" group-title="News &amp; Opinion" tvg-chno="36",News State UP/UK
+#EXTINF:-1 tvg-id="36" tvg-name="nnatuk" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/Web/thumbnail/aa098647-c807-4387-9be0-61289f46ad44.png" group-title="News & Opinion" tvg-chno="36",News State UP/UK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://newsnation.cdn.runn.tv/nnup/master_nnup_runntv.m3u8
 
-#EXTINF:-1 tvg-id="44" tvg-name="tv9news9" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9NEWS9/Web/thumbnail/f39177fb-49a6-4104-9ccc-db5ee3354e73.png" group-title="News &amp; Opinion" tvg-chno="44",News9
+#EXTINF:-1 tvg-id="44" tvg-name="tv9news9" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9NEWS9/Web/thumbnail/f39177fb-49a6-4104-9ccc-db5ee3354e73.png" group-title="News & Opinion" tvg-chno="44",News9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://news9.cdn.runn.tv/amg01106c3/hls.m3u8
 
-#EXTINF:-1 tvg-id="183" tvg-name="ptcnew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png" group-title="News &amp; Opinion" tvg-chno="183",PTC News
+#EXTINF:-1 tvg-id="183" tvg-name="ptcnew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png" group-title="News & Opinion" tvg-chno="183",PTC News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="178" tvg-name="rbngla" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png" group-title="News &amp; Opinion" tvg-chno="178",Republic Bangla
+#EXTINF:-1 tvg-id="178" tvg-name="rbngla" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png" group-title="News & Opinion" tvg-chno="178",Republic Bangla
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://rbangla.cdn.runn.tv/amg01218c5/hls.m3u8
 
-#EXTINF:-1 tvg-id="177" tvg-name="rbhart" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBHART/Web/thumbnail/d61817ba-3ddf-4617-8ec7-cc0e4c1f89ad.png" group-title="News &amp; Opinion" tvg-chno="177",Republic Bharat
+#EXTINF:-1 tvg-id="177" tvg-name="rbhart" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBHART/Web/thumbnail/d61817ba-3ddf-4617-8ec7-cc0e4c1f89ad.png" group-title="News & Opinion" tvg-chno="177",Republic Bharat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://rbharat.cdn.runn.tv/amg01218c7/hls.m3u8
 
-#EXTINF:-1 tvg-id="175" tvg-name="rbusns" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBUSNS/Web/thumbnail/0612c2a9-b7f2-4adb-8e84-338a3b06c9e3.png" group-title="News &amp; Opinion" tvg-chno="175",Republic Business
+#EXTINF:-1 tvg-id="175" tvg-name="rbusns" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBUSNS/Web/thumbnail/0612c2a9-b7f2-4adb-8e84-338a3b06c9e3.png" group-title="News & Opinion" tvg-chno="175",Republic Business
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8
 
-#EXTINF:-1 tvg-id="176" tvg-name="rkanda" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png" group-title="News &amp; Opinion" tvg-chno="176",Republic Kannada
+#EXTINF:-1 tvg-id="176" tvg-name="rkanda" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png" group-title="News & Opinion" tvg-chno="176",Republic Kannada
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://rkannada.cdn.runn.tv/amg01218c4/hls.m3u8
 
-#EXTINF:-1 tvg-id="174" tvg-name="rpbctv" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png" group-title="News &amp; Opinion" tvg-chno="174",Republic TV
+#EXTINF:-1 tvg-id="174" tvg-name="rpbctv" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png" group-title="News & Opinion" tvg-chno="174",Republic TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://republictv.cdn.runn.tv/amg01218c6/hls.m3u8
 
-#EXTINF:-1 tvg-id="45" tvg-name="tv9bha" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9BHA/Web/thumbnail/4eaef931-e0a5-449e-90aa-aa4da623b0c0.png" group-title="News &amp; Opinion" tvg-chno="45",TV9 Bharatvarsh
+#EXTINF:-1 tvg-id="45" tvg-name="tv9bha" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9BHA/Web/thumbnail/4eaef931-e0a5-449e-90aa-aa4da623b0c0.png" group-title="News & Opinion" tvg-chno="45",TV9 Bharatvarsh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://tv9-bharatvarsh.cdn.runn.tv/amg01106c2/hls.m3u8
 
-#EXTINF:-1 tvg-id="92" tvg-name="tv9mar" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9MAR/Mobile/thumbnail/ae52c8c0-1da5-4083-998d-64b094f441b2.png" group-title="News &amp; Opinion" tvg-chno="92",TV9 Marathi
+#EXTINF:-1 tvg-id="92" tvg-name="tv9mar" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9MAR/Mobile/thumbnail/ae52c8c0-1da5-4083-998d-64b094f441b2.png" group-title="News & Opinion" tvg-chno="92",TV9 Marathi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://tv9-marathi.cdn.runn.tv/amg01106c7/hls.m3u8
 
-#EXTINF:-1 tvg-id="91" tvg-name="tv9tel" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9TEL/Mobile/thumbnail/8266b9a7-0c86-4afd-b655-0740ec7605c2.png" group-title="News &amp; Opinion" tvg-chno="91",TV9 Telugu
+#EXTINF:-1 tvg-id="91" tvg-name="tv9tel" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9TEL/Mobile/thumbnail/8266b9a7-0c86-4afd-b655-0740ec7605c2.png" group-title="News & Opinion" tvg-chno="91",TV9 Telugu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://tv9-telugu.cdn.runn.tv/amg01106c4/hls.m3u8
 
-#EXTINF:-1 tvg-id="148" tvg-name="wiowio" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/WIOWIO/Web/thumbnail/136a19aa-2c3f-4926-9877-695c4f77dd30.png" group-title="News &amp; Opinion" tvg-chno="148",WION
+#EXTINF:-1 tvg-id="148" tvg-name="wiowio" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/WIOWIO/Web/thumbnail/136a19aa-2c3f-4926-9877-695c4f77dd30.png" group-title="News & Opinion" tvg-chno="148",WION
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d1eteppongifks.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="149" tvg-name="zee24g" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEE24G/Web/thumbnail/439daa34-20de-4ed6-a16f-e7cb23352ee5.png" group-title="News &amp; Opinion" tvg-chno="149",Zee 24 Ghanta
+#EXTINF:-1 tvg-id="149" tvg-name="zee24g" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEE24G/Web/thumbnail/439daa34-20de-4ed6-a16f-e7cb23352ee5.png" group-title="News & Opinion" tvg-chno="149",Zee 24 Ghanta
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d383nbhkt8dma2.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="150" tvg-name="zee24k" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEE24K/Web/thumbnail/9cbf205a-7bed-40af-bd35-a239d59f299c.png" group-title="News &amp; Opinion" tvg-chno="150",Zee 24 Kalak
+#EXTINF:-1 tvg-id="150" tvg-name="zee24k" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEE24K/Web/thumbnail/9cbf205a-7bed-40af-bd35-a239d59f299c.png" group-title="News & Opinion" tvg-chno="150",Zee 24 Kalak
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2rdijfyvt7tt7.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="151" tvg-name="zee24t" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEE24T/Web/thumbnail/531e483a-3297-47cf-90a2-67a826170814.png" group-title="News &amp; Opinion" tvg-chno="151",Zee 24 Taas
+#EXTINF:-1 tvg-id="151" tvg-name="zee24t" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEE24T/Web/thumbnail/531e483a-3297-47cf-90a2-67a826170814.png" group-title="News & Opinion" tvg-chno="151",Zee 24 Taas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2wp1bpb924cyo.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="152" tvg-name="zeebha" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEBHA/Web/thumbnail/88ebda4e-2b0a-4a6a-8218-da27270eec8e.png" group-title="News &amp; Opinion" tvg-chno="152",Zee Bharat
+#EXTINF:-1 tvg-id="152" tvg-name="zeebha" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEBHA/Web/thumbnail/88ebda4e-2b0a-4a6a-8218-da27270eec8e.png" group-title="News & Opinion" tvg-chno="152",Zee Bharat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://dcoz4dytv0z2z.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="153" tvg-name="zebhjh" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEBHJH/Web/thumbnail/6d8d8e98-6490-46ce-8d50-fa635c668c72.png" group-title="News &amp; Opinion" tvg-chno="153",Zee Bihar Jharkhand
+#EXTINF:-1 tvg-id="153" tvg-name="zebhjh" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEBHJH/Web/thumbnail/6d8d8e98-6490-46ce-8d50-fa635c668c72.png" group-title="News & Opinion" tvg-chno="153",Zee Bihar Jharkhand
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://dkgjdzvng4ve9.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="154" tvg-name="zeebus" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEBUS/Web/thumbnail/0baf2feb-838b-4fc8-89f5-4fbba9d3e5ac.png" group-title="News &amp; Opinion" tvg-chno="154",Zee Business
+#EXTINF:-1 tvg-id="154" tvg-name="zeebus" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEBUS/Web/thumbnail/0baf2feb-838b-4fc8-89f5-4fbba9d3e5ac.png" group-title="News & Opinion" tvg-chno="154",Zee Business
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d3ntrii1obp834.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="155" tvg-name="zeednh" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDNH/Web/thumbnail/142ee851-f9e9-45a3-81b7-64bae61e3df0.png" group-title="News &amp; Opinion" tvg-chno="155",Zee Delhi NCR Haryana
+#EXTINF:-1 tvg-id="155" tvg-name="zeednh" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDNH/Web/thumbnail/142ee851-f9e9-45a3-81b7-64bae61e3df0.png" group-title="News & Opinion" tvg-chno="155",Zee Delhi NCR Haryana
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d3f4heh688zv6z.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="156" tvg-name="zeeknw" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEKNW/Web/thumbnail/46a9b743-0b0e-4282-aadd-2fa0cfa8184b.png" group-title="News &amp; Opinion" tvg-chno="156",Zee Kannada News
+#EXTINF:-1 tvg-id="156" tvg-name="zeeknw" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEKNW/Web/thumbnail/46a9b743-0b0e-4282-aadd-2fa0cfa8184b.png" group-title="News & Opinion" tvg-chno="156",Zee Kannada News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d1lxidc0d3upz1.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="157" tvg-name="zeempc" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEMPC/Web/thumbnail/ba30dc20-c1ec-485e-a103-c62fedd0ef44.png" group-title="News &amp; Opinion" tvg-chno="157",Zee MP Chattisgarh
+#EXTINF:-1 tvg-id="157" tvg-name="zeempc" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEMPC/Web/thumbnail/ba30dc20-c1ec-485e-a103-c62fedd0ef44.png" group-title="News & Opinion" tvg-chno="157",Zee MP Chattisgarh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://dj8ytslnga9bq.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="158" tvg-name="zeenew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEENEW/Web/thumbnail/99e36171-d860-4a5a-a731-e81687c36060.png" group-title="News &amp; Opinion" tvg-chno="158",Zee News
+#EXTINF:-1 tvg-id="158" tvg-name="zeenew" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEENEW/Web/thumbnail/99e36171-d860-4a5a-a731-e81687c36060.png" group-title="News & Opinion" tvg-chno="158",Zee News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2i5cdjvd1pr5l.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="159" tvg-name="zeephp" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEPHP/Web/thumbnail/507e4430-4ebd-4558-b163-c5e8197aee49.png" group-title="News &amp; Opinion" tvg-chno="159",Zee Punjab Haryana HP
+#EXTINF:-1 tvg-id="159" tvg-name="zeephp" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEPHP/Web/thumbnail/507e4430-4ebd-4558-b163-c5e8197aee49.png" group-title="News & Opinion" tvg-chno="159",Zee Punjab Haryana HP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2ojjyn7hq12yb.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="160" tvg-name="zeeraj" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEERAJ/Web/thumbnail/9535573d-33d5-4fb0-92a9-d6d19be7737b.png" group-title="News &amp; Opinion" tvg-chno="160",Zee Rajasthan News
+#EXTINF:-1 tvg-id="160" tvg-name="zeeraj" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEERAJ/Web/thumbnail/9535573d-33d5-4fb0-92a9-d6d19be7737b.png" group-title="News & Opinion" tvg-chno="160",Zee Rajasthan News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2s0nm772jwqx0.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="161" tvg-name="zeetel" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEETEL/Web/thumbnail/ddbbe00e-fd57-4585-8fb9-e889b6ea194b.png" group-title="News &amp; Opinion" tvg-chno="161",Zee Telugu News
+#EXTINF:-1 tvg-id="161" tvg-name="zeetel" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEETEL/Web/thumbnail/ddbbe00e-fd57-4585-8fb9-e889b6ea194b.png" group-title="News & Opinion" tvg-chno="161",Zee Telugu News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
 https://d2p1suhl4d5har.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-id="162" tvg-name="zeupuk" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEUPUK/Web/thumbnail/209512f6-62fb-4e69-b71c-019fe39b6dcb.png" group-title="News &amp; Opinion" tvg-chno="162",Zee UP UK
+#EXTINF:-1 tvg-id="162" tvg-name="zeupuk" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEUPUK/Web/thumbnail/209512f6-62fb-4e69-b71c-019fe39b6dcb.png" group-title="News & Opinion" tvg-chno="162",Zee UP UK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
