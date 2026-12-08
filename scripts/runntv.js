@@ -852,7 +852,7 @@ function generatePlaylist(channels) {
       `tvg-id="${xmlEscape(id)}"`,
       `tvg-name="${xmlEscape(code || name)}"`,
       `tvg-logo="${xmlEscape(logo)}"`,
-      `group-title="${xmlEscape(group)}"`,
+      `group-title="${group}"`,
       `tvg-chno="${xmlEscape(id)}"`
     ].join(" ");
 
