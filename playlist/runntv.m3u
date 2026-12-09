@@ -164,19 +164,19 @@ https://amg14122-amg14122c1-amgplt0249.playout.now3.amagi.tv/playout/amg14122/am
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://zfast.cdn.runn.tv/zfast/stream/zeecom/playlist.m3u8
+https://zfast.cdn.runn.tv/zfast/stream/zeecom/ext/playlist.m3u8
 
 #EXTINF:-1 tvg-id="165" tvg-name="zeedil" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDIL/Web/thumbnail/129b4d55-4ecd-4576-8e1d-03f005c3ce54.png" group-title="Entertainment" tvg-chno="165",Zee Dil Se
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://zfast.cdn.runn.tv/zfast/stream/zeedil/playlist.m3u8
+https://zfast.cdn.runn.tv/zfast/stream/zeedil/ext/playlist.m3u8
 
 #EXTINF:-1 tvg-id="166" tvg-name="zeehor" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEHOR/Web/thumbnail/74b334dc-0c07-43ef-96b2-67ac4277635e.png" group-title="Entertainment" tvg-chno="166",Zee Horror Nights
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://zfast.cdn.runn.tv/zfast/stream/zeehor/playlist.m3u8
+https://zfast.cdn.runn.tv/zfast/stream/zeehor/ext/playlist.m3u8
 
 #EXTINF:-1 tvg-id="128" tvg-name="altmov" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ALTMOV/Web/thumbnail/6b0ed93c-db95-4d9b-8bad-a0c0245782c2.png" group-title="Movies" tvg-chno="128",All Time Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -278,13 +278,13 @@ https://supflm-telugu.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://zfast.cdn.runn.tv/zfast/stream/zeecin/playlist.m3u8
+https://zfast.cdn.runn.tv/zfast/stream/zeecin/ext/playlist.m3u8
 
 #EXTINF:-1 tvg-id="167" tvg-name="zeesfl" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEESFL/Web/thumbnail/7837e5a0-cf59-4fa5-9c7a-4453ef46f141.png" group-title="Movies" tvg-chno="167",Zee South Flix
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://runn.tv
 #EXTVLCOPT:http-referrer=https://runn.tv/
-https://zfast.cdn.runn.tv/zfast/stream/zeesfl/playlist.m3u8
+https://zfast.cdn.runn.tv/zfast/stream/zeesfl/ext/playlist.m3u8
 
 #EXTINF:-1 tvg-id="80" tvg-name="carcar" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CARCAR/Mobile/thumbnail/54317851-3356-4b71-85af-f36b5c0250ae.png" group-title="Kids" tvg-chno="80",Cartoon TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
